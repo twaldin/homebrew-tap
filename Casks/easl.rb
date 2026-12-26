@@ -1,7 +1,7 @@
 # Written by twaldin/easl's Release workflow (scripts/homebrew-cask.sh); the next release replaces it.
 cask "easl" do
-  version "0.3.14"
-  sha256 "fc6b10d3d5622455407e5f8480799d76968eafa3b8479762ef909dc786fa757c"
+  version "0.3.15"
+  sha256 "290b2020399a7cc23769b64e8fbef1940ff2f8ca7c5e25d1ff65c65a88733ad1"
 
   url "https://github.com/twaldin/easl/releases/download/v#{version}/easl-#{version}.zip"
   name "easl"
@@ -9,8 +9,10 @@ cask "easl" do
   homepage "https://easl.sh/"
 
   livecheck do
-    url :url
-    strategy :github_latest
+    url "https://easl.sh/latest.json"
+    strategy :json do |json|
+      json["version"]
+    end
   end
 
   depends_on arch: :arm64
@@ -43,6 +45,9 @@ cask "easl" do
   ]
 
   caveats <<~CAVEATS
+    Easl Desktop, for macOS, Windows and Linux, is easl's new app:
+      brew install --cask twaldin/tap/easl-desktop
+
     Terminal tiles need zmx; the easl CLI, agent integrations, and host-file helpers need Bun 1.4.3 or later:
       brew install neurosnap/tap/zmx oven-sh/bun/bun
 
