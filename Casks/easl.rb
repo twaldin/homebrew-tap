@@ -1,7 +1,7 @@
 # Written by twaldin/easl's Release workflow (scripts/homebrew-cask.sh); the next release replaces it.
 cask "easl" do
-  version "0.3.15"
-  sha256 "290b2020399a7cc23769b64e8fbef1940ff2f8ca7c5e25d1ff65c65a88733ad1"
+  version "0.3.16"
+  sha256 "83dc82fe65ec776b9d73cc303c85b9c4018fcc55b3d3e21dda5aaa6b0255af02"
 
   url "https://github.com/twaldin/easl/releases/download/v#{version}/easl-#{version}.zip"
   name "easl"
