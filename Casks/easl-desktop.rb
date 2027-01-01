@@ -1,7 +1,7 @@
 # Written by twaldin/easl's Desktop release workflow (clients/desktop/packaging/homebrew-cask.sh).
 cask "easl-desktop" do
-  version "0.3.15"
-  sha256 "ed5ec1454bccee63409d84c1bd37bc036043e83c68d7c90d1a6ce531e141654f"
+  version "0.3.17"
+  sha256 "f1a9f2af7d88c21a9851bbd62320672eac6e1a105bb03b765b9d943063ced76f"
 
   url "https://github.com/twaldin/easl/releases/download/desktop-v#{version}/easl-desktop-macos-arm64.zip"
   name "Easl Desktop"
